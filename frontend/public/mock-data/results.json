@@ -1,0 +1,56 @@
+{
+  "results": [
+    {
+      "id": "result-1",
+      "attempt_id": "attempt-1",
+      "student_id": "student-1",
+      "exam_id": "exam-1",
+      "total_marks": 50,
+      "marks_obtained": 38,
+      "percentage": 76,
+      "grade": "B",
+      "pass_status": "pass",
+      "evaluated_at": "2024-01-20T10:46:00Z",
+      "created_at": "2024-01-20T10:46:00Z"
+    },
+    {
+      "id": "result-2",
+      "attempt_id": "attempt-2",
+      "student_id": "student-1",
+      "exam_id": "exam-2",
+      "total_marks": 100,
+      "marks_obtained": 76,
+      "percentage": 76,
+      "grade": "B",
+      "pass_status": "pass",
+      "evaluated_at": "2024-01-21T15:21:00Z",
+      "created_at": "2024-01-21T15:21:00Z"
+    },
+    {
+      "id": "result-3",
+      "attempt_id": "attempt-3",
+      "student_id": "student-2",
+      "exam_id": "exam-3",
+      "total_marks": 30,
+      "marks_obtained": 26,
+      "percentage": 86.67,
+      "grade": "A",
+      "pass_status": "pass",
+      "evaluated_at": "2024-01-22T09:41:00Z",
+      "created_at": "2024-01-22T09:41:00Z"
+    },
+    {
+      "id": "result-4",
+      "attempt_id": "attempt-4",
+      "student_id": "student-3",
+      "exam_id": "exam-5",
+      "total_marks": 20,
+      "marks_obtained": 20,
+      "percentage": 100,
+      "grade": "A+",
+      "pass_status": "pass",
+      "evaluated_at": "2024-01-23T11:26:00Z",
+      "created_at": "2024-01-23T11:26:00Z"
+    }
+  ]
+}

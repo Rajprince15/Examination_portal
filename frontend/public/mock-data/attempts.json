@@ -1,0 +1,150 @@
+{
+  "attempts": [
+    {
+      "id": "attempt-1",
+      "exam_id": "exam-1",
+      "student_id": "student-1",
+      "attempt_number": 1,
+      "start_time": "2024-01-20T10:00:00Z",
+      "end_time": "2024-01-20T10:45:00Z",
+      "time_taken_seconds": 2700,
+      "status": "submitted",
+      "randomized_question_order": ["q1", "q2", "q3", "q4", "q5"],
+      "answers": [
+        {
+          "question_id": "q1",
+          "student_answer": "A Library",
+          "is_correct": true,
+          "marks_obtained": 2
+        },
+        {
+          "question_id": "q2",
+          "student_answer": "useEffect",
+          "is_correct": true,
+          "marks_obtained": 2
+        },
+        {
+          "question_id": "q3",
+          "student_answer": "Virtual DOM is a lightweight copy of the actual DOM that React uses to optimize rendering...",
+          "is_correct": null,
+          "marks_obtained": 4
+        },
+        {
+          "question_id": "q4",
+          "student_answer": "JavaScript XML syntax extension",
+          "is_correct": true,
+          "marks_obtained": 2
+        },
+        {
+          "question_id": "q5",
+          "student_answer": "Props",
+          "is_correct": true,
+          "marks_obtained": 2
+        }
+      ],
+      "created_at": "2024-01-20T10:00:00Z"
+    },
+    {
+      "id": "attempt-2",
+      "exam_id": "exam-2",
+      "student_id": "student-1",
+      "attempt_number": 1,
+      "start_time": "2024-01-21T14:00:00Z",
+      "end_time": "2024-01-21T15:20:00Z",
+      "time_taken_seconds": 4800,
+      "status": "submitted",
+      "randomized_question_order": ["q6", "q7", "q8", "q9", "q10"],
+      "answers": [
+        {
+          "question_id": "q6",
+          "student_answer": "Declares a block-scoped variable",
+          "is_correct": true,
+          "marks_obtained": 2
+        },
+        {
+          "question_id": "q7",
+          "student_answer": "A closure is a function that has access to variables in its outer scope...",
+          "is_correct": null,
+          "marks_obtained": 4
+        },
+        {
+          "question_id": "q8",
+          "student_answer": "push()",
+          "is_correct": true,
+          "marks_obtained": 2
+        },
+        {
+          "question_id": "q9",
+          "student_answer": "'==' checks value, '===' checks value and type",
+          "is_correct": true,
+          "marks_obtained": 3
+        },
+        {
+          "question_id": "q10",
+          "student_answer": "The event loop is responsible for handling asynchronous operations in JavaScript...",
+          "is_correct": null,
+          "marks_obtained": 8
+        }
+      ],
+      "created_at": "2024-01-21T14:00:00Z"
+    },
+    {
+      "id": "attempt-3",
+      "exam_id": "exam-3",
+      "student_id": "student-2",
+      "attempt_number": 1,
+      "start_time": "2024-01-22T09:00:00Z",
+      "end_time": "2024-01-22T09:40:00Z",
+      "time_taken_seconds": 2400,
+      "status": "submitted",
+      "randomized_question_order": ["q11", "q12", "q13"],
+      "answers": [
+        {
+          "question_id": "q11",
+          "student_answer": "color",
+          "is_correct": true,
+          "marks_obtained": 1
+        },
+        {
+          "question_id": "q12",
+          "student_answer": "Creating flexible layouts",
+          "is_correct": true,
+          "marks_obtained": 2
+        },
+        {
+          "question_id": "q13",
+          "student_answer": "The CSS box model consists of margin, border, padding, and content...",
+          "is_correct": null,
+          "marks_obtained": 5
+        }
+      ],
+      "created_at": "2024-01-22T09:00:00Z"
+    },
+    {
+      "id": "attempt-4",
+      "exam_id": "exam-5",
+      "student_id": "student-3",
+      "attempt_number": 1,
+      "start_time": "2024-01-23T11:00:00Z",
+      "end_time": "2024-01-23T11:25:00Z",
+      "time_taken_seconds": 1500,
+      "status": "submitted",
+      "randomized_question_order": ["q14", "q15"],
+      "answers": [
+        {
+          "question_id": "q14",
+          "student_answer": "PUT",
+          "is_correct": true,
+          "marks_obtained": 2
+        },
+        {
+          "question_id": "q15",
+          "student_answer": "Representational State Transfer",
+          "is_correct": true,
+          "marks_obtained": 2
+        }
+      ],
+      "created_at": "2024-01-23T11:00:00Z"
+    }
+  ]
+}
