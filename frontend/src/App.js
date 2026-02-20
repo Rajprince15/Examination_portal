@@ -4,6 +4,7 @@ import { AuthProvider } from '@/context/AuthContext';
 import { ThemeProvider } from '@/context/ThemeContext';
 import { ExamProvider } from '@/context/ExamContext';
 import { Toaster } from '@/components/ui/toaster';
+import { Toaster as Sonner } from '@/components/ui/sonner';
 import { MockDataIndicator } from '@/components/common/MockDataIndicator';
 import { ProtectedRoute } from '@/components/auth/ProtectedRoute';
 
@@ -131,6 +132,7 @@ function App() {
 
               <MockDataIndicator />
               <Toaster />
+              <Sonner />
             </div>
           </BrowserRouter>
         </ExamProvider>
