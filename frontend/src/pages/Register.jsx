@@ -5,7 +5,6 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Label } from '@/components/ui/label';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { ErrorMessage } from '@/components/common/ErrorMessage';
 import { BookOpen } from 'lucide-react';
 
@@ -14,8 +13,7 @@ export const Register = () => {
     email: '',
     password: '',
     confirmPassword: '',
-    full_name: '',
-    role: 'student'
+    full_name: ''
   });
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
@@ -48,12 +46,10 @@ export const Register = () => {
         email: formData.email,
         password: formData.password,
         full_name: formData.full_name,
-        role: formData.role
+        role: 'student'
       });
       
-      // Redirect based on role
-      const redirectTo = formData.role === 'admin' ? '/admin/dashboard' : '/student/dashboard';
-      navigate(redirectTo);
+      navigate('/student/dashboard');
     } catch (err) {
       setError(err.message || 'Registration failed. Please try again.');
     } finally {
@@ -105,19 +101,6 @@ export const Register = () => {
               />
             </div>
 
-            <div className="space-y-2">
-              <Label htmlFor="role">Role</Label>
-              <Select value={formData.role} onValueChange={(value) => handleChange('role', value)} disabled={loading}>
-                <SelectTrigger>
-                  <SelectValue placeholder="Select role" />
-                </SelectTrigger>
-                <SelectContent>
-                  <SelectItem value="student">Student</SelectItem>
-                  <SelectItem value="admin">Admin</SelectItem>
-                </SelectContent>
-              </Select>
-            </div>
-            
             <div className="space-y-2">
               <Label htmlFor="password">Password</Label>
               <Input

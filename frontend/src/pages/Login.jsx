@@ -15,6 +15,11 @@ export const Login = () => {
   const [loading, setLoading] = useState(false);
   const { login } = useAuth();
   const navigate = useNavigate();
+  const setDemoCredentials = (demoEmail, demoPassword) => {
+    setEmail(demoEmail);
+    setPassword(demoPassword);
+    setError('');
+  };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -81,6 +86,26 @@ export const Login = () => {
               <p className="font-medium text-blue-900 dark:text-blue-100 mb-2">Demo Credentials:</p>
               <p className="text-blue-700 dark:text-blue-300"><strong>Admin:</strong> admin@example.com / admin123</p>
               <p className="text-blue-700 dark:text-blue-300"><strong>Student:</strong> student@example.com / student123</p>
+              <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  onClick={() => setDemoCredentials('admin@example.com', 'admin123')}
+                  disabled={loading}
+                >
+                  Use Admin Demo
+                </Button>
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  onClick={() => setDemoCredentials('student@example.com', 'student123')}
+                  disabled={loading}
+                >
+                  Use Student Demo
+                </Button>
+              </div>
             </div>
           </CardContent>
           <CardFooter className="flex flex-col gap-4">
